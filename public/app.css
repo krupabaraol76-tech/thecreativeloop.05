@@ -1011,6 +1011,32 @@ h2 em {
     padding: 25px;
   }
 }
+.hero-brand-logo {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 12px;
+  padding-right: 2px;
+}
+.hero-brand-logo img {
+  display: block;
+  width: 240px;
+  max-width: 75%;
+  height: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+@media (max-width: 700px) {
+  .hero-brand-logo {
+    justify-content: center;
+    margin-top: 15px;
+  }
+  .hero-brand-logo img {
+    width: 210px;
+    max-width: 80%;
+  }
+}
 
 /* src/index.css */
 * {

@@ -37380,7 +37380,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
           "img",
           {
-            src: "/public/logo.png",
+            src: "/public/logo/logo.png",
             alt: "TheCreativeLoop.05 logo",
             onError: (e) => {
               e.currentTarget.style.display = "none";
@@ -37408,23 +37408,45 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   function Footer() {
     return /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("footer", { className: "footer", children: [
       /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "footer-brand", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("img", { src: "/public/logo.png", alt: "", onError: (e) => e.currentTarget.style.display = "none" }),
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+          "img",
+          {
+            src: "/public/logo/logo.png",
+            alt: "TheCreativeLoop.05 logo",
+            onError: (e) => {
+              e.currentTarget.style.display = "none";
+            }
+          }
+        ),
         /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("span", { children: [
           "TheCreativeLoop",
           /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("small", { children: ".05" })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("p", { children: "Creating without limits." })
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("p", { children: "Where technology finds logic, and art finds expression." })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "footer-links", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(Link, { to: "/", children: "Home" }),
         /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(Link, { to: "/gallery", children: "Gallery" }),
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(Link, { to: "/collections", children: "Collections" }),
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(Link, { to: "/behind", children: "Behind the Canvas" }),
         /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(Link, { to: "/shop", children: "Shop" }),
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(Link, { to: "/contact", children: "Contact" }),
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("a", { href: INSTAGRAM, target: "_blank", rel: "noreferrer", children: "Instagram \u2197" })
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(Link, { to: "/contact", children: "Contact" })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "footer-socials", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("a", { href: INSTAGRAM, target: "_blank", rel: "noreferrer", children: "Instagram \u2197" }),
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("a", { href: "https://github.com/krupabaraol76-tech", target: "_blank", rel: "noreferrer", children: "GitHub \u2197" }),
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("a", { href: "https://www.linkedin.com/in/krupaba-raol-0b49153a4/", target: "_blank", rel: "noreferrer", children: "LinkedIn \u2197" }),
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("a", { href: "mailto:krupabaraol76@gmail.com", children: "Email \u2197" })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "footer-signature", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("p", { children: "Made of creativity, curiosity and a little bit of code." }),
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { children: "Designed with love by TheCreativeLoop.05" }),
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("small", { children: "IT STUDENT \xB7 DEVELOPER \xB7 ARTIST" })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("small", { className: "copyright", children: [
         "\xA9 ",
         (/* @__PURE__ */ new Date()).getFullYear(),
-        " TheCreativeLoop.05"
+        " TheCreativeLoop.05 \xB7 All rights reserved."
       ] })
     ] });
   }
@@ -37518,12 +37540,29 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
                     }
                   }
                 ),
-                /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "portrait-placeholder", style: { display: "none" }, children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { children: "THE ARTIST" }),
-                  /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("em", { children: "Your portrait goes here" })
-                ] })
+                /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)(
+                  "div",
+                  {
+                    className: "portrait-placeholder",
+                    style: { display: "none" },
+                    children: [
+                      /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("span", { children: "THE ARTIST" }),
+                      /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("em", { children: "Your portrait goes here" })
+                    ]
+                  }
+                )
               ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("p", { className: "portrait-caption", children: "The person behind the creations." })
+              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("p", { className: "portrait-caption", children: "The person behind the creations." }),
+              /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "hero-brand-logo", children: /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+                "img",
+                {
+                  src: "/public/logo/logo.png",
+                  alt: "TheCreativeLoop.05 original brand logo",
+                  onError: (e) => {
+                    e.currentTarget.style.display = "none";
+                  }
+                }
+              ) })
             ]
           }
         ),
@@ -37551,7 +37590,14 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           ] }),
           /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(Link, { to: "/gallery", className: "under-link", children: "View gallery \u2197" })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "art-grid", children: artworks.slice(0, 3).map((item, i) => /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(ArtworkCard, { item, index: i }, item.title)) })
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("div", { className: "art-grid", children: artworks.slice(0, 3).map((item, i) => /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(
+          ArtworkCard,
+          {
+            item,
+            index: i
+          },
+          item.title
+        )) })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("section", { className: "quote-section", children: [
         /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("p", { className: "eyebrow", children: "A THOUGHT FROM THE STUDIO" }),

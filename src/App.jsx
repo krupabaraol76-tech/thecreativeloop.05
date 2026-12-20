@@ -78,7 +78,7 @@ function Header() {
   return (
     <header className="header">
       <Link to="/" className="logo-link" onClick={() => setOpen(false)}>
-        <img src="/public/logo.png" alt="TheCreativeLoop.05 logo"
+        <img src="/public/logo/logo.png" alt="TheCreativeLoop.05 logo"
           onError={e => { e.currentTarget.style.display = 'none' }} />
         <span>TheCreativeLoop<small>.05</small></span>
       </Link>
@@ -99,24 +99,53 @@ function Header() {
   )
 }
 
+
 function Footer() {
   return (
     <footer className="footer">
+
       <div className="footer-brand">
-        <img src="/public/logo.png" alt="" onError={e => e.currentTarget.style.display = 'none'} />
+        <img
+          src="/public/logo/logo.png"
+          alt="TheCreativeLoop.05 logo"
+          onError={e => { e.currentTarget.style.display = 'none' }}
+        />
+
         <span>TheCreativeLoop<small>.05</small></span>
-        <p>Creating without limits.</p>
+
+        <p>Where technology finds logic, and art finds expression.</p>
       </div>
+
       <div className="footer-links">
+        <Link to="/">Home</Link>
         <Link to="/gallery">Gallery</Link>
+        <Link to="/collections">Collections</Link>
+        <Link to="/behind">Behind the Canvas</Link>
         <Link to="/shop">Shop</Link>
         <Link to="/contact">Contact</Link>
-        <a href={INSTAGRAM} target="_blank" rel="noreferrer">Instagram ↗</a>
       </div>
-      <small className="copyright">© {new Date().getFullYear()} TheCreativeLoop.05</small>
+
+      <div className="footer-socials">
+        <a href={INSTAGRAM} target="_blank" rel="noreferrer">Instagram ↗</a>
+        <a href="https://github.com/krupabaraol76-tech" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/krupaba-raol-0b49153a4/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a href="mailto:krupabaraol76@gmail.com">Email ↗</a>
+      </div>
+
+      <div className="footer-signature">
+        <p>Made of creativity, curiosity and a little bit of code.</p>
+        <span>Designed with love by TheCreativeLoop.05</span>
+        <small>IT STUDENT · DEVELOPER · ARTIST</small>
+      </div>
+
+      <small className="copyright">
+        © {new Date().getFullYear()} TheCreativeLoop.05 · All rights reserved.
+      </small>
+
     </footer>
   )
 }
+
 
 function PageIntro({ eyebrow, title, description }) {
   return (
@@ -157,53 +186,96 @@ function ArtworkCard({ item, index, shop = false }) {
   )
 }
 
+
 function Home() {
   return (
     <>
       <section className="hero">
         <div className="hero-copy">
           <p className="eyebrow">ART · EXPRESSION · IMAGINATION</p>
-          <motion.h1 initial={{ opacity: 0, y: 25 }}
-            animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
+
+          <motion.h1
+            initial={{ opacity: 0, y: 25 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+          >
             Creating a world<br />
             of <em>my own.</em>
           </motion.h1>
+
           <p className="hero-description">
             Welcome to my creative space — a world of colours,
             imagination, tradition and little details that make
             every creation special.
           </p>
+
           <div className="hero-actions">
-            <Link className="dark-button" to="/gallery">Explore my art ↗</Link>
-            <Link className="under-link" to="/artist">Meet the artist</Link>
+            <Link className="dark-button" to="/gallery">
+              Explore my art ↗
+            </Link>
+            <Link className="under-link" to="/artist">
+              Meet the artist
+            </Link>
           </div>
-          <p className="hero-signature">A PERSONAL ART JOURNEY · THECREATIVELOOP.05</p>
+
+          <p className="hero-signature">
+            A PERSONAL ART JOURNEY · THECREATIVELOOP.05
+          </p>
         </div>
 
-        <motion.div className="portrait-area"
+        <motion.div
+          className="portrait-area"
           initial={{ opacity: 0, scale: 0.96 }}
           animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 1 }}>
+          transition={{ duration: 1 }}
+        >
           <div className="portrait-frame">
-            <img src="/public/artists/portrait.jpg"
+            <img
+              src="/public/artists/portrait.jpg"
               alt="The artist behind TheCreativeLoop.05"
               onError={e => {
                 e.currentTarget.style.display = 'none'
                 e.currentTarget.parentElement.classList.add('portrait-empty')
-              }} />
-            <div className="portrait-placeholder" style={{ display: 'none' }}>
+              }}
+            />
+
+            <div
+              className="portrait-placeholder"
+              style={{ display: 'none' }}
+            >
               <span>THE ARTIST</span>
               <em>Your portrait goes here</em>
             </div>
           </div>
-          <p className="portrait-caption">The person behind the creations.</p>
+
+          <p className="portrait-caption">
+            The person behind the creations.
+          </p>
+
+          <div className="hero-brand-logo">
+            <img
+              src="/public/logo/logo.png"
+              alt="TheCreativeLoop.05 original brand logo"
+              onError={e => {
+                e.currentTarget.style.display = 'none'
+              }}
+            />
+          </div>
         </motion.div>
-        <a href="#welcome" className="scroll-cue">SCROLL TO DISCOVER ↓</a>
+
+        <a href="#welcome" className="scroll-cue">
+          SCROLL TO DISCOVER ↓
+        </a>
       </section>
 
       <section className="welcome-section" id="welcome">
         <p className="eyebrow">WELCOME TO MY CREATIVE WORLD</p>
-        <h2>Every creation begins<br />with a <em>little imagination.</em></h2>
+
+        <h2>
+          Every creation begins<br />
+          with a <em>little imagination.</em>
+        </h2>
+
         <p>
           TheCreativeLoop.05 is a personal space where I share my
           love for art, colour and creative expression. From exploring
@@ -211,7 +283,10 @@ function Home() {
           forms, every piece is part of a journey of learning,
           patience and passion.
         </p>
-        <Link to="/artist" className="under-link">A little about me ↗</Link>
+
+        <Link to="/artist" className="under-link">
+          A little about me ↗
+        </Link>
       </section>
 
       <section className="section featured-section">
@@ -220,28 +295,60 @@ function Home() {
             <p className="eyebrow">A GLIMPSE INTO MY WORLD</p>
             <h2>Selected <em>creations.</em></h2>
           </div>
-          <Link to="/gallery" className="under-link">View gallery ↗</Link>
+
+          <Link to="/gallery" className="under-link">
+            View gallery ↗
+          </Link>
         </div>
+
         <div className="art-grid">
-          {artworks.slice(0, 3).map((item, i) =>
-            <ArtworkCard key={item.title} item={item} index={i} />)}
+          {artworks.slice(0, 3).map((item, i) => (
+            <ArtworkCard
+              key={item.title}
+              item={item}
+              index={i}
+            />
+          ))}
         </div>
       </section>
 
       <section className="quote-section">
         <p className="eyebrow">A THOUGHT FROM THE STUDIO</p>
-        <h2>There is beauty in<br />the process of <em>creating.</em></h2>
-        <Link to="/behind-the-canvas" className="light-link">Behind the canvas ↗</Link>
+
+        <h2>
+          There is beauty in<br />
+          the process of <em>creating.</em>
+        </h2>
+
+        <Link to="/behind-the-canvas" className="light-link">
+          Behind the canvas ↗
+        </Link>
       </section>
 
       <section className="home-shop section">
         <div>
           <p className="eyebrow">FIND SOMETHING MEANINGFUL</p>
-          <h2>Art made with<br /><em>feeling.</em></h2>
-          <p>Explore selected creations and enquire about owning an original piece.</p>
-          <Link to="/shop" className="dark-button">Explore the shop ↗</Link>
+
+          <h2>
+            Art made with<br />
+            <em>feeling.</em>
+          </h2>
+
+          <p>
+            Explore selected creations and enquire about owning
+            an original piece.
+          </p>
+
+          <Link to="/shop" className="dark-button">
+            Explore the shop ↗
+          </Link>
         </div>
-        <div className="shop-decoration">ART<br /><em>with</em><br />meaning</div>
+
+        <div className="shop-decoration">
+          ART<br />
+          <em>with</em><br />
+          meaning
+        </div>
       </section>
     </>
   )
